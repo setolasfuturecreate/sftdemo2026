@@ -4,8 +4,9 @@
 /* noscript */
 
 #loading {
-  display: none !important;
+  display: none;
 }
+
 .nosc {
   display: block;
   clear: both;
@@ -30,6 +31,14 @@
 .slider-wrap , .breadcrumb{
   margin-top:240px;
 }
+
+.fadein,
+.fadein:nth-child(2n) {
+    opacity: 1 !important;
+    transform: translate(0,0) !important;
+    transition: none !important;
+}
+
 @media print {
   .nosc {
     display: none;

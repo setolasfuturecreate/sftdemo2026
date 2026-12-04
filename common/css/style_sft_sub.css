@@ -503,7 +503,6 @@ h2.ttl {
 }
 
 
-
 /* ------------------------------ btn-flat-border 詳細へ ------------------------------- */
 
 .btn-flat-border {
@@ -1713,12 +1712,6 @@ ul.brand-card img {
 }
 
 
-
-
-
-
-
-
 .gallery.news-1,
 .gallery.news-2,
 .gallery.news-3,
@@ -1752,14 +1745,14 @@ ul.brand-card img {
   grid-template-columns: repeat(6, 1fr);
 }
 
-/*
+/**/
 @media (hover: hover) and (pointer: fine) {
   .gallery img:hover {
     transform: scale(1.03);
     box-shadow: 0 4px 12px rgba(0,0,0,.08);
   }
 }
-*/
+
 @media (max-width: 720px) {
 
   .gallery.brands-4,
@@ -2478,8 +2471,12 @@ input[type=checkbox]:indeterminate:after {
     letter-spacing: -0.1rem;
 }
 
+.release_table .tag0202  {
+    letter-spacing : 0.05rem;
+}
+
 .release_table .tag0301  {
-    letter-spacing : -0.05rem;
+    letter-spacing : 0.0rem;
 }
 
 .release_table .tag0402  {
@@ -2832,7 +2829,9 @@ input[type=checkbox]:indeterminate:after {
 
 /* ------------------------------ careers ------------------------------- */
 
-
+dl.recruit-title{
+  font-size 1.2rem;
+}
 
 
 .recruit-title-full,
@@ -2847,7 +2846,7 @@ input[type=checkbox]:indeterminate:after {
 .recruit-title-place,
 .recruit-title-station {
   display: inline-block;
-  margin-right: 32px;
+  margin-left: 28px;
   margin-bottom: 10px;
 }
 
@@ -3339,7 +3338,7 @@ div.qa_c {
 }
 
 .qa .qaa .qaaa {
-  margin-top: 1rem;
+  margin-top: 1.4rem;
   margin-bottom: 1rem;
 }
 
