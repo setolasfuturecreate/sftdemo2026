@@ -646,7 +646,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 var locations = [
 //  [34.345076,134.047506, "創作和食 瀬to菜", "japanese-restaurant", "/services/dining/#setona"],
   [34.344883,134.051239, "割烹 匠", "japanese-restaurant", "/services/dining/#takumi"],
-  [34.345103,134.05087, "SANUKI FOOD FACTORY（サヌキ フード ファクトリー）", "cafe", "/services/cafe/#sanuki-food-factory"],
+  [34.345103,134.05087, "CAFE & BAR IKUNAS（カフェ アンド バー イクナス）", "cafe", "/services/cafe/#cafe-and-bar-ikunas"],
   [34.372085,133.942311, "旧南原邸", "cafe", "/services/cafe/#kyu-nanbaratei"],
   [34.350414,134.047607, "Passerelle（パスレル）", "sweets", "/services/sweets/#passerelle"],
   [34.346642,134.050781, "Maison de CIELetMER（メゾン・ド・シエルエメア）", "sweets", "/services/sweets/#maison-de-cleletmer"],
