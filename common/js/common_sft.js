@@ -13,7 +13,7 @@
 //Google Tag Analytics---------------------------------------------------------------------
 const gtmScript = document.createElement('script');
 gtmScript.async = true;
-gtmScript.src = 'https://googletagmanager.com';
+gtmScript.src = 'https://googletagmanager.com/gtag/js?id=G-E170ZM7128';
 document.head.appendChild(gtmScript);
 
 window.dataLayer = window.dataLayer || [];
