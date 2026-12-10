@@ -1146,7 +1146,6 @@ aside .btn-flat-border {
   width:80%;
   max-width:1200px;
   height:auto;
-
 }
 
 .news-eyecatch {
@@ -1160,6 +1159,7 @@ aside .btn-flat-border {
   aspect-ratio: 1200 / 630;
   object-fit: cover;
   border-radius: 8px;
+  border: 1px solid rgb(226,232,240);
 }
 
 @media (max-width: 720px) {
