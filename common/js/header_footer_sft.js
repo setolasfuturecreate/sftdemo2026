@@ -309,7 +309,7 @@ function logo_name(){
           <div>\
             <a href="https://www.ikunas.com/view/page/stm" target="_blank" rel="noopener">\
               <div class="logo_name-child">\
-                <img src="/common/img/cafe-and-bar-ikunas/logo.png" alt="cafe-and-bar-ikunas ロゴ" width="160" height="160">\
+                <img src="/common/img/cafe-and-bar-ikunas/logo.png" alt="cafe-and-bar-ikunas ロゴ" width="160" height="43">\
               </div>\
               <span>CAFE & BAR IKUNAS（カフェ アンド バー イクナス）<img src="/common/img/i_window.png" alt="別ウィンドウで開く" width="15" height="15"></span>\
             </a>\
