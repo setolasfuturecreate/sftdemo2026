@@ -11,15 +11,15 @@
 
 
 //Google Tag Analytics---------------------------------------------------------------------
-const gtmScript = document.createElement('script');
-gtmScript.async = true;
-gtmScript.src = 'https://googletagmanager.com/gtag/js?id=G-E170ZM7128';
-document.head.appendChild(gtmScript);
+//const gtmScript = document.createElement('script');
+//gtmScript.async = true;
+//gtmScript.src = 'https://googletagmanager.com/gtag/js?id=G-E170ZM7128';
+//document.head.appendChild(gtmScript);
 
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-E170ZM7128');
+//window.dataLayer = window.dataLayer || [];
+//function gtag(){dataLayer.push(arguments);}
+//gtag('js', new Date());
+//gtag('config', 'G-E170ZM7128');
 
 
 
