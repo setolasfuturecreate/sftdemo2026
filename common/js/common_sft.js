@@ -24,27 +24,25 @@ gtag('config', 'G-E170ZM7128');
 
 
 //ルートパス開発環境---------------------------------------------------------------------
-$(document).ready(function () {
-
-    // GitHub Pages上だけ有効
-    if (location.hostname !== "setolasfuturecreate.github.io") {
-        return;
-    }
-
+$(document).ready(function() {
+  if (!location.protocol.match("http")) {
     var ROOT = "https://setolasfuturecreate.github.io/sftdemo2026";
-
-    $("[src^='/']").each(function () {
-        $(this).attr("src", ROOT + $(this).attr("src"));
+    if (ref.match(/\/$/)) {
+      ref = ref.replace(/\/$/, "");
+    }
+    $("[src^='/']", "html").each(function() {
+      result = ref + $(this).attr("src");
+      $(this).attr("src", result);
     });
-
-    $("[href^='/']").each(function () {
-        $(this).attr("href", ROOT + $(this).attr("href"));
+    $("[href^='/']", "html").each(function() {
+      result = ref + $(this).attr("href");
+      $(this).attr("href", result);
     });
-
-    $("[action^='/']").each(function () {
-        $(this).attr("action", ROOT + $(this).attr("action"));
+    $("[action^='/']", "html").each(function() {
+      result = ref + $(this).attr("action");
+      $(this).attr("action", result);
     });
-
+  }
 });
 
 
