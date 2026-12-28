@@ -1750,7 +1750,7 @@ table tbody th {
   text-align: left !important;
 }
 
-table ul li {
+table ul li , table ol li{
   margin-left: 25px;
 }
 
@@ -1760,7 +1760,7 @@ table .link_ul {
   list-style-type: none;
 }
 
-table .link_ul li {
+table .link_ul li , table .ol li {
   margin: 0 !important;
   padding: 0 !important;
 }

@@ -2829,53 +2829,30 @@ input[type=checkbox]:indeterminate:after {
 
 /* ------------------------------ careers ------------------------------- */
 
-dl.recruit-title{
-  font-size 1.2rem;
-}
-
-
 .recruit-title-full,
 .recruit-title-keiyaku,
-.recruit-title-part {
-  display: inline-block;
-  font-weight: bold;
-  letter-spacing: -0.05rem;
-}
-
+.recruit-title-part,
 .recruit-title-money,
 .recruit-title-place,
 .recruit-title-station {
   display: inline-block;
-  margin-left: 16px;
-  margin-bottom: 10px;
+  margin-right: 16px;
+  margin-left: 0;
+  font-weight:bold;
 }
 
 .recruit-title-full::before,
 .recruit-title-keiyaku::before,
-.recruit-title-part::before {
-  content: "";
-  display: inline-block;
-  width: 32px;
-  height: 32px;
-  vertical-align: -4px;
-}
-
-.recruit-title-full::after,
-.recruit-title-keiyaku::after,
-.recruit-title-part::after {
-  content: "：";
-  display: inline-block;
-}
-
+.recruit-title-part::before,
 .recruit-title-money::before,
 .recruit-title-place::before,
 .recruit-title-station::before {
   content: "";
   display: inline-block;
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   margin-right: 3px;
-  vertical-align: -8px;
+  vertical-align: -4px;
 }
 
 .recruit-title-full::before { background: url(../../common/img/i_careers/syain.png) no-repeat center / contain; }
@@ -2942,7 +2919,7 @@ dl.recruit-title{
 
 .recruit-title img {
   width: calc(100% + 1px);
-  height: 140px;
+  height: 160px;
   margin-top: -1px;
   margin-left: -1px;
   object-fit: cover;
@@ -2952,21 +2929,31 @@ dl.recruit-title{
 
 .recruit-title h3,
 .recruit-title h4 {
-  margin: 5px 15px 0;
+  margin: 0 15px;
   padding: 0;
   display: -webkit-box;
   overflow: hidden;
   letter-spacing: -0.05rem;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 1;
 }
 
 .recruit-title .hako {
-  margin: 5px 15px 10px;
+  margin: 0px 15px;
+  font-size:0.9rem;
   display: -webkit-box;
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+}
+
+.recruit-title .hako_date{
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 15px 10px 15px;
+  font-size:0.8rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
 }
 
 .recruit-title .recruit-title-full::before,
@@ -2995,8 +2982,8 @@ dl.recruit-title{
   vertical-align: -2px;
   opacity: .7;
 }
-
-
+/*
+*/
 
 /* ------------------------------ recruit jobs ------------------------------- */
 
