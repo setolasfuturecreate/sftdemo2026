@@ -2852,7 +2852,7 @@ input[type=checkbox]:indeterminate:after {
   width: 28px;
   height: 28px;
   margin-right: 3px;
-  vertical-align: -4px;
+  vertical-align: -8px;
 }
 
 .recruit-title-full::before { background: url(../../common/img/i_careers/syain.png) no-repeat center / contain; }
@@ -2947,6 +2947,29 @@ input[type=checkbox]:indeterminate:after {
   -webkit-line-clamp: 2;
 }
 
+.recruit-title .recruit-title-full,
+.recruit-title .recruit-title-keiyaku,
+.recruit-title .recruit-title-part,
+.recruit-title .recruit-title-money,
+.recruit-title .recruit-title-place,
+.recruit-title .recruit-title-station {
+  display: inline;
+  margin: 5px 10px 5px 0;
+}
+
+.recruit-title .recruit-title-full::before,
+.recruit-title .recruit-title-keiyaku::before,
+.recruit-title .recruit-title-part::before,
+.recruit-title .recruit-title-money::before,
+.recruit-title .recruit-title-place::before,
+.recruit-title .recruit-title-station::before {
+  width: 20px;
+  height: 20px;
+  margin-right: 3px;
+  vertical-align: -4px;
+  opacity: .7;
+}
+
 .recruit-title .hako_date{
   display: -webkit-box;
   overflow: hidden;
@@ -2956,34 +2979,6 @@ input[type=checkbox]:indeterminate:after {
   -webkit-line-clamp: 1;
 }
 
-.recruit-title .recruit-title-full::before,
-.recruit-title .recruit-title-keiyaku::before,
-.recruit-title .recruit-title-part::before {
-  width: 24px;
-  height: 24px;
-  margin-right: 1px;
-  vertical-align: -4px;
-  opacity: .7;
-}
-
-.recruit-title .recruit-title-money,
-.recruit-title .recruit-title-place,
-.recruit-title .recruit-title-station {
-  display: inline;
-  margin: 5px 10px 5px 0;
-}
-
-.recruit-title .recruit-title-money::before,
-.recruit-title .recruit-title-place::before,
-.recruit-title .recruit-title-station::before {
-  width: 20px;
-  height: 20px;
-  margin-right: 3px;
-  vertical-align: -2px;
-  opacity: .7;
-}
-/*
-*/
 
 /* ------------------------------ recruit jobs ------------------------------- */
 
