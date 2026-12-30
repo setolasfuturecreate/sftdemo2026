@@ -1139,6 +1139,17 @@ aside .btn-flat-border {
   word-break: break-all;
 }
 
+.article-meta {
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(226, 232, 240, .8);
+}
+
+.article-meta h2 {
+  font-size: 1.4rem;
+  margin-top: 40px; 
+  margin-bottom: 10px;
+}
 
 /* ------------------------------ アイキャッチ ------------------------------- */
 
@@ -2940,7 +2951,7 @@ input[type=checkbox]:indeterminate:after {
 
 .recruit-title .hako {
   margin: 0px 15px;
-  font-size:0.9rem;
+  letter-spacing: -0.05rem;
   display: -webkit-box;
   overflow: hidden;
   -webkit-box-orient: vertical;
@@ -2965,7 +2976,7 @@ input[type=checkbox]:indeterminate:after {
 .recruit-title .recruit-title-station::before {
   width: 20px;
   height: 20px;
-  margin-right: 3px;
+  margin-right: 1px;
   vertical-align: -4px;
   opacity: .7;
 }
@@ -3229,7 +3240,7 @@ margin-bottom:20px;
   padding:20px 0;
   border : 1px solid rgba(0,140,207,.1);
   border-radius: 40px;
-  box-shadow: 6px 6px 12px rgb(197,197,197), -6px -6px 12px rgb(255,255,255);
+  box-shadow: 3px 3px 6px rgb(197,197,197), -3px -3px 6px rgb(255,255,255);
   background-color : rgba(243,245,252,.8);
   vertical-align: top;
   text-align :center;
@@ -3307,6 +3318,75 @@ margin-bottom:20px;
 .pictogram{
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
+}
+
+/* ------------------------------ entry-btn ------------------------------- */
+.entry-btn{
+  display:block;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  width:calc(100% / 3);
+  margin:50px auto;
+  padding:15px 10px;
+  overflow:hidden;
+  border:1px solid rgba(77,77,77,1);
+  border-radius:50px;
+  background:rgba(0,140,207,.1);
+  box-shadow:0 2px 4px rgba(0,0,0,.04);
+  font-weight:600;
+  letter-spacing:.2rem;
+  transition:.4s;
+
+}
+
+.entry-btn::after {
+  position:absolute;
+  top:40px;
+  right:30px;
+  width:16px;
+  height:16px;
+  margin-top:3px;
+  transform:rotate(45deg);
+  border-top:3px solid rgba(77,77,77,1);
+  border-right:3px solid rgba(77,77,77,1);
+  content:"";
+  transition:.4s;
+}
+
+.entry-btn:hover {
+  background-color:rgba(0,140,207,1);
+  border:1px solid rgba(0,140,207,1);
+  color:rgb(255,255,255);
+  text-decoration:none;
+}
+.entry-btn:hover::after {
+  border-top:3px solid rgb(255,255,255);
+  border-right:3px solid rgb(255,255,255);
+}
+
+.entry-btn span{
+  display : block;
+  font-size:1.4rem;
+}
+
+@media (max-width:960px) {
+  .entry-btn {
+    width:calc(100% / 2);
+  }
+}
+
+@media (max-width:720px) {
+  .entry-btn {
+    width:calc((100% / 3) * 2);
+  }
+}
+
+@media (max-width:480px) {
+  .entry-btn {
+    width:calc(100% - 50px);
+    letter-spacing:0;
+  }
 }
 
 
