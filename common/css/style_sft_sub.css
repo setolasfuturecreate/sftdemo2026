@@ -1133,8 +1133,7 @@ aside .btn-flat-border {
   margin-right: 15px;
 }
 
-.js-mail,
-.url li {
+.js-mail, .js-mail-c, .js-mail-p, .js-mail-r, .url li {
   margin: 0;
   word-break: break-all;
 }
@@ -2847,7 +2846,7 @@ input[type=checkbox]:indeterminate:after {
 .recruit-title-place,
 .recruit-title-station {
   display: inline-block;
-  margin-right: 16px;
+  margin-right: 20px;
   margin-left: 0;
   font-weight:bold;
 }
@@ -2863,7 +2862,7 @@ input[type=checkbox]:indeterminate:after {
   width: 28px;
   height: 28px;
   margin-right: 3px;
-  vertical-align: -8px;
+  vertical-align: -4px;
 }
 
 .recruit-title-full::before { background: url(../../common/img/i_careers/syain.png) no-repeat center / contain; }
@@ -2887,6 +2886,7 @@ input[type=checkbox]:indeterminate:after {
   gap: 30px;
   margin: 50px 0;
 }
+
 
 @media screen and (max-width: 960px) {
   .recruit-title {
@@ -2985,11 +2985,16 @@ input[type=checkbox]:indeterminate:after {
   display: -webkit-box;
   overflow: hidden;
   margin: 0 15px 10px 15px;
-  font-size:0.8rem;
+  font-size:0.9rem;
+  font-weight:bold;
+  letter-spacing: 0rem;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 1;
 }
 
+.job{
+  font-size:1.2rem;
+}
 
 /* ------------------------------ recruit jobs ------------------------------- */
 
@@ -3310,7 +3315,7 @@ margin-bottom:20px;
   padding:10px 0;
 }
 .pictogram .picto {
-  font-size: 1.2rem;
+  font-size : 1.4rem;
 }
 }
 
