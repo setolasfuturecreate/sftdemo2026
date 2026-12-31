@@ -2883,7 +2883,7 @@ input[type=checkbox]:indeterminate:after {
 
 .recruit-title {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 30px;
   margin: 50px 0;
 }
@@ -3342,7 +3342,7 @@ margin-bottom:20px;
 
 .entry-btn::after {
   position:absolute;
-  top:40px;
+  top:36px;
   right:30px;
   width:16px;
   height:16px;
