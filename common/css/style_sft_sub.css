@@ -1109,18 +1109,18 @@ aside .btn-flat-border {
 
 .template h2 {
   margin-top: 60px;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
 .template h2.title {
-  margin-top: 24px;
-  margin-bottom: 30px;
+  margin-top: 30px;
+  margin-bottom: 20px;
 }
 
 .template h3,
 .template h4,
 .template h5 {
-  margin-top: 40px;
+  margin-top: 50px;
   margin-bottom: 20px;
 }
 
@@ -2940,7 +2940,7 @@ input[type=checkbox]:indeterminate:after {
 
 .recruit-title h3,
 .recruit-title h4 {
-  margin: 0 15px;
+  margin: 5px 15px 0 15px;
   padding: 0;
   display: -webkit-box;
   overflow: hidden;
@@ -2950,7 +2950,7 @@ input[type=checkbox]:indeterminate:after {
 }
 
 .recruit-title .hako {
-  margin: 0px 15px;
+  margin: 5px 15px;
   letter-spacing: -0.05rem;
   display: -webkit-box;
   overflow: hidden;
@@ -3179,10 +3179,11 @@ margin-bottom:20px;
 .miryoku_hako {
   background: rgba(216, 232, 240, 0.5);
   border-radius: 20px;
-  padding:0 5% 5% 5%;
+  padding:8% 5% 5% 5%;
 }
 
 .miryoku_hako h3{
+  margin-top:0;
   text-align  :center;
   font-size:1.4rem;
 }
